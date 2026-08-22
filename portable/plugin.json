@@ -1,0 +1,34 @@
+{
+  "name": "ecommerce-growth-toolkit",
+  "version": "1.0.0",
+  "description": "11 expert skills for ecommerce and digital-agency work: SEO audits, website security audits, keyword research, competitor analysis, conversion reviews, product copy, checkout trust audits, pricing analysis, email campaigns, and site performance checks.",
+  "authors": [
+    {
+      "name": "Eugene Bosman",
+      "url": "https://github.com/djgene01"
+    }
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/djgene01/ecommerce-toolkit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/djgene01/ecommerce-toolkit"
+  },
+  "keywords": [
+    "seo",
+    "security-audit",
+    "keyword-research",
+    "ecommerce",
+    "competitor-analysis",
+    "conversion-optimization",
+    "email-marketing",
+    "site-performance",
+    "ai-skills"
+  ],
+  "components": {
+    "skills": "./skills"
+  },
+  "compatibility": {
+    "agent_plugins": "^1.0.0"
+  }
+}

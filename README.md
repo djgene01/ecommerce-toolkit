@@ -92,6 +92,15 @@ Or explicitly:
 Use the ecommerce-toolkit:checkout-trust-audit skill on my checkout flow
 ```
 
+## 🔌 OpenAI / Agent Plugins v1 Format
+
+This pack also ships as a portable **Agent Plugins v1.0.0** package (with `plugin.json`) for any compatible agent — see the [`portable/`](portable/) folder or download `ecommerce-growth-toolkit-openai-1.0.0.zip` from the [releases page](https://github.com/djgene01/ecommerce-toolkit/releases).
+
+| Format | Manifest | Install target |
+|---|---|---|
+| Hermes native | `plugin.yaml` | `~/.hermes/plugins/` |
+| Portable / OpenAI-compatible | `plugin.json` | Any Agent Plugins v1 loader |
+
 ## 🧠 How It Works Under the Hood
 
 Each skill is a structured SKILL.md containing:
