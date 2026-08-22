@@ -1,4 +1,5 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ecommerce-growth-toolkit",
   "version": "1.0.0",
   "description": "11 expert skills for ecommerce and digital-agency work: SEO audits, website security audits, keyword research, competitor analysis, conversion reviews, product copy, checkout trust audits, pricing analysis, email campaigns, and site performance checks.",
